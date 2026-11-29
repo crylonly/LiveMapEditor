@@ -1,0 +1,10 @@
+- Name: LiveMapEditor
+  Version: 0.9.4.2
+  DLL: LiveMapEditor.dll
+  Dependencies:
+    - Name: Everest
+      Version: 1.6662.0
+
+
+
+

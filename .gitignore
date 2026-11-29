@@ -1,0 +1,71 @@
+# .NET and IDE output
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+.vscode/
+TestResults/
+*.user
+*.suo
+*.rsuser
+*.pdb
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Game installs, third-party mods, maps, and player data
+/work/
+/outputs/
+/publish/
+/artifacts/
+/dist/
+[Cc]eleste/
+[Mm]ods/
+[Mm]aps/
+[Ss]aves/
+[Mm]od[Ss]ettings/
+/CelesteDir/
+/Content/
+/Everest/
+LiveMapEditor Exports/
+LiveMapEditor Recovery/
+LiveMapEditor-*.jsonl
+*.bin
+*.celeste
+*.lme-original.bak
+*.zip
+*.zip.disabled
+
+# Machine-specific settings and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local captures, test output, and caches
+/screenshots/
+/captures/
+/qa/
+/perf/
+/logs/
+/smoke-*/
+/test-*/
+*.log
+*.tmp
+*.bak
+*.dmp
+*.trace
+*.etl
+*.nettrace
+*.coverage
+*.cache
+__pycache__/
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,514 @@
+Language	语言
+General	常规
+Appearance	外观
+Motion	动画
+Shortcuts	快捷键
+Assets	素材
+Recovery	恢复
+Settings	设置
+Close settings	关闭
+Reset category	重置当前分类
+Paste a local PNG or JPG path	粘贴本地 PNG 或 JPG 路径
+Press a new key	按下新按键
+{0} is already assigned.	{0} 已被占用。
+Overlay workspace	覆盖式工作区
+Fit scene	适应场景
+Default grid	默认显示网格
+Pin Resources	固定资源面板
+Pin Inspector	固定检查器
+Show minimap	显示小地图
+Minimap size	小地图大小
+Minimap opacity	小地图不透明度
+Minimap corner	小地图位置
+Top left	左上
+Top center	上方居中
+Top right	右上
+Center left	左侧居中
+Center	居中
+Center right	右侧居中
+Bottom left	左下
+Bottom center	下方居中
+Bottom right	右下
+World pause	暂停游戏
+P · Free camera while paused	P · 暂停时使用自由相机
+Theme	主题
+Dark	深色
+Canvas	画布
+Accent HEX	强调色 HEX
+Enter a six-digit HEX color.	请输入六位十六进制颜色。
+UI scale	界面缩放
+Text size	文字大小
+Font weight	字重
+Regular	常规
+Medium	中等
+Semibold	半粗
+Bold	粗体
+Corner radius	圆角半径
+Panel opacity	面板不透明度
+Canvas card opacity	画布卡片不透明度
+Control opacity	控件底框透明度
+Show shortcut hints	显示快捷键提示
+Canvas background	画布背景
+Local image path	本地图片路径
+Image opacity	图片不透明度
+Image dim	图片调暗
+Image fit	图片缩放
+Cover	铺满
+Contain	完整显示
+Actual size	实际大小
+Image alignment	图片对齐
+Background image	背景图片
+Restore default	恢复默认
+Animations	启用动画
+Animation speed	动画速度
+Toggle editor	开关编辑器
+Hide workspace	收起工作区
+Focus chapter map	聚焦章节地图
+Decal transform menu	Decal 变换菜单
+Overlap picker	重叠对象选择器
+Middle-click transform	中键打开变换菜单
+Export / undo / redo	导出 / 撤销 / 重做
+Pause / grid / delete	暂停 / 网格 / 删除
+Default layout	默认布局
+Per category	按分类
+Grid	网格
+Compact cards	紧凑卡片
+List	列表
+Default size	默认大小
+Library layout & size	素材库布局与大小
+Clear overrides	清除自定义布局
+Auto save	自动保存
+Save interval	保存间隔
+ min	 分钟
+Recovery point limit	恢复点上限
+Chapter recovery	章节恢复
+View recovery points	查看恢复点
+No chapter is available for recovery.	当前没有可恢复的章节。
+Category reset.	已重置当前分类。
+FG Tiles	前景 Tile
+BG Tiles	背景 Tile
+FG Decals	前景 Decal
+BG Decals	背景 Decal
+Stylegrounds	背景
+Entities	实体
+Triggers	触发器
+Decals	Decal
+Resources	资源
+Inspector	检查器
+Unpin panel	取消固定面板
+Pin panel	固定面板
+Hide panel	隐藏面板
+Close	关闭
+Exit	退出
+{0}  Exit	{0}  退出
+Exit editor · 	退出编辑器 · 
+Export map · Ctrl+S	导出地图 · Ctrl+S
+Undo · Ctrl+Z	撤销 · Ctrl+Z
+Redo · Ctrl+Y	重做 · Ctrl+Y
+Grid · G	网格 · G
+Browse current category	浏览当前分类
+Quick shelf · Favorites and Recent	快捷素材栏
+Select decals	选择
+Delete tool · Delete removes selection	删除
+Toggle 8-pixel snap	切换 8 像素吸附
+Flip horizontally	水平翻转
+Flip vertically	垂直翻转
+Rotate 90° clockwise	顺时针旋转 90°
+Copy selection · Ctrl+C	复制选区 · Ctrl+C
+Replace selected decal textures	替换选中 Decal 的纹理
+Reset placement attributes	重置放置属性
+Pick decal and attributes	吸取 Decal 及其属性
+Select objects	选择
+Reload current room	重新加载当前房间
+Delete selection · Delete	删除
+Duplicate styleground	复制背景
+Delete styleground · Delete	删除
+Move earlier	上移
+Move later	下移
+Move to other layer	移到另一图层
+Toggle styleground visibility	切换背景可见性
+Browse {0} stylegrounds	浏览{0}背景效果
+More category tools	更多分类工具
+Runtime variables	变量
+Environment	环境
+Hide or solo editor layers	隐藏或显示编辑器图层
+Fit · show complete scene (click for Crop)	适应 · 显示完整场景（点击切换到裁切）
+Crop · fixed pixel scale (click for Fit)	裁切 · 固定像素比例（点击切换到适应）
+Switch to docked workspace	切换到停靠式工作区
+Switch to overlay workspace	切换到覆盖式工作区
+Resources · hide all: 	 收起资源工作区：
+Inspector · hide all: 	 收起检查器工作区：
+Resume · P	继续 · P
+Pause · P	暂停 · P
+Reload {0}	待重载 {0}
+Waiting {0}	等待 {0}
+Failed {0}	失败 {0}
+ · edits recorded, reload the room to apply.	 · 已记录修改，重载房间后生效。
+Search rooms	搜索房间
+Next	下一项
+Locate	定位
+Overview	总览
+Reload	重载
+Hide mini	隐藏小地图
+Show mini	显示小地图
+Corner	位置
+Size {0}	大小 {0}
+Alpha {0}	不透明度 {0}
+Close chapter map	关闭
+Double-click a room   ·   Middle/right drag   ·   Scroll to zoom	双击房间进入 · 中键或右键拖动 · 滚轮缩放
+No rooms match.	没有匹配的房间。
+Flip X	水平翻转
+Flip Y	垂直翻转
+Scale	缩放
+Scale X	横向缩放
+Scale Y	纵向缩放
+Rotation	旋转
+Color	颜色
+Alpha	不透明度
+Depth	深度
+Reset	重置
+Overlap	重叠
+No visible decal at the pointer.	指针处没有可见 Decal。
+Scene sample unavailable: 	无法从场景取样：
+Objects under pointer	指针下的对象
+Depth · Enter to confirm	深度 · 按 Enter 确认
+ · drag to adjust · click/Enter to accept	 · 拖动调整 · 点击或按 Enter 确认
+Drag the rotation handle · Esc cancels	拖动旋转手柄 · Esc 取消
+Drag a scale handle · Esc cancels	拖动缩放手柄 · Esc 取消
+Click to sample the rendered game scene · Esc to cancel	点击游戏画面取色 · Esc 取消
+Click a decal to pick texture and attributes · Esc to cancel	点击 Decal 吸取纹理和属性 · Esc 取消
+Decal color	Decal 颜色
+Texture	纹理
+Layer	图层
+LiveMapEditor: unsaved map edits (editor / Ctrl+S)	LiveMapEditor：地图有未保存的修改（编辑器 / Ctrl+S）
+Unsaved changes  •  Ctrl+S	有未保存的修改  •  Ctrl+S
+Map unavailable: 	无法打开地图：
+Map has unsaved edits. Reopen the same map and use Ctrl+S.	地图有未保存的修改。重新打开同一地图后按 Ctrl+S。
+Show the destination layer first.	请先显示目标图层。
+Decal update failed: 	Decal 更新失败：
+Move the player clear of the edited tile first.	请先将玩家移出修改的 Tile。
+History update failed: 	历史记录更新失败：
+Saved · nested Apply preview requires LiveMapEditor on this Everest version	已保存 · 当前 Everest 版本需要 LiveMapEditor 预览嵌套 Apply 组
+Saved  	已保存  
+Map exported; recovery history could not be marked: 	已导出地图，但无法标记恢复记录：
+Save failed: 	保存失败：
+Mixed	混合值
+Enter a depth offset that keeps each depth in the 32-bit range.	请输入偏移量，使每个深度都在 32 位整数范围内。
+Enter an alpha offset from -100 to 100 percentage points.	请输入 −100 到 100 个百分点的不透明度偏移量。
+Enter a signed 32-bit integer.	请输入 32 位有符号整数。
+Enter three RGB values from 0 to 255.	请输入三个 0 到 255 的 RGB 值。
+Enter an alpha percentage from 0 to 100.	请输入 0 到 100 的不透明度百分比。
+Color needs 6 or 8 hex digits.	颜色需要 6 或 8 位十六进制数。
+Unknown Decal texture.	未知的 Decal 纹理。
+Enter a finite number.	请输入有限数值。
+FG	前景
+BG	背景
+All decals	所有 Decal
+Unpin asset library	取消固定素材库
+Pin asset library	固定素材库
+Close asset library	关闭
+Quick shelf	快捷栏
+Floating browser	浮动浏览器
+Full library	完整素材库
+Replace decals	替换 Decal
+Decal library	Decal 素材库
+Search all decals	搜索所有 Decal
+No matching decals	没有匹配的 Decal
+{0} decals	{0} 个 Decal
+Unsaved map edits. Reopen the map to export.	地图有未保存的修改。重新打开地图即可导出。
+Single-axis scaling would shear this selection	单轴缩放会使选区产生剪切变形
+Single-axis scaling would shear this selection. Use a corner handle.	单轴缩放会使选区产生剪切变形。请使用角部手柄。
+Close color picker · Esc	关闭 · Esc
+Sample color from the rendered scene	从游戏画面取色
+World —  |  Screen —	世界 —  |  屏幕 —
+Object anchor	对象锚点
+Selection center	选区中心
+Pointer	指针
+World {0}  |  Screen {1}  |  Tile {2}, {3}	世界 {0}  |  屏幕 {1}  |  Tile {2}, {3}
+{0} · World {1} | Screen {2} | Tile {3}, {4}	{0} · 世界 {1} | 屏幕 {2} | Tile {3}, {4}
+Last canvas position · 	上次画布位置 · 
+ · Click to copy	 · 点击复制
+Coordinates copied	已复制坐标
+Could not copy coordinates	无法复制坐标
+Clipboard unavailable in this FNA environment	当前 FNA 环境无法使用剪贴板
+Color grades	色彩分级
+Environment · chapter preview	环境 · 章节预览
+Light	光照
+Bloom	泛光
+Grade	色彩分级
+Distort	扭曲
+Darkness	暗度
+Bloom base	泛光基准
+Bloom strength	泛光强度
+Filter color grades	筛选色彩分级
+Chapter defaults · Ctrl+S exports	章节默认设置 · Ctrl+S 导出
+Triggers and room effects can override	触发器和房间效果可以覆盖此设置
+Apply	应用
+Cancel	取消
+Chapter defaults saved in memory. Room logic controls part of the live effect.	已在内存中保存章节默认设置。房间逻辑控制部分实时效果。
+Chapter defaults applied. Ctrl+S exports them.	已应用章节默认设置。按 Ctrl+S 导出。
+Drag · Shift 1 · normal 10 · Ctrl 100 · Ctrl+Shift 1000 / px · Double-click to type	拖动 · Shift 1 · 默认 10 · Ctrl 100 · Ctrl+Shift 1000 / 像素 · 双击输入
+Drag to change · Shift fine adjust · Double-click to type	拖动调整 · Shift 微调 · 双击输入
+Search properties...	搜索属性…
+Clear property filter	清除属性筛选
+Position {0}	{0} 轴位置
+Position X	横向位置
+On · click to turn off	已开启 · 点击关闭
+Off · click to turn on	已关闭 · 点击开启
+Transform	变换
+Placement	放置
+Placement preview	放置预览
+Select a decal	请选择 Decal
+{0} selected	已选中 {0} 项
+Offset	偏移
+Set value	设置数值
+Restore session value	恢复会话初始值
+Unlock scale ratio	解除等比缩放
+Link scale ratio	锁定缩放比例
+Geometry	几何
+Properties	属性
+Editor layer visibility	编辑器图层可见性
+Show all layers	显示所有图层
+Hide/show {0}	显示或隐藏{0}
+Solo {0}	仅显示{0}
+Room logic controls part of the live environment; chapter defaults are retained.	房间逻辑控制部分实时环境效果，章节默认设置已保留。
+Tile library unavailable: 	无法打开 Tile 素材库：
+Stylegrounds unavailable: 	背景不可用：
+Recovery unavailable: 	恢复功能不可用：
+Recovery failed: 	恢复失败：
+the chapter could not be loaded.	无法加载章节。
+Chapter recovered · Ctrl+S exports	已恢复章节 · Ctrl+S 导出
+Cannot enter this room from the current game state.	当前游戏状态无法进入此房间。
+A pending global entity needs the chapter reopened to apply.	需要重新打开章节才能应用待处理的全局实体。
+Room {0} has no clear player spawn.	房间 {0} 没有无阻挡的玩家出生点。
+Room {0} loaded.	已加载房间 {0}。
+Room load failed: 	加载房间失败：
+Locate in asset library	在素材库中定位
+No matching material in this library.	此素材库中没有匹配的素材。
+Material unavailable in the loaded library.	已加载的素材库中找不到此素材。
+Remove favorite	取消收藏
+Add favorite	添加收藏
+Browse	浏览
+Favorites	收藏
+Recent	最近使用
+Presets	预设
+Save selection	保存选区
+Search this list	搜索此列表
+Preset name · Enter to save	预设名称 · 按 Enter 保存
+Click X again to delete this preset	再次点击 X 删除该预设
+No saved materials here	这里没有已保存的素材
+Unavailable	不可用
+Smaller thumbnails	缩小缩略图
+Larger thumbnails	放大缩略图
+Thumbnail grid	缩略图网格
+Text list	文字列表
+Close asset information	关闭素材信息
+{0} unreadable material records skipped	已跳过 {0} 条无法读取的素材记录
+Material data could not be loaded: 	无法加载素材数据：
+Enter a preset name	请输入预设名称
+Material data could not be saved: 	无法保存素材数据：
+A room needs at least one player spawn.	房间至少需要一个玩家出生点。
+Move player clear	移开玩家
+Reset room to apply	重载房间后生效
+Native instance	原生实例
+Runtime absent	运行时实例缺失
+Room load only	仅房间加载时生效
+Alt-click a polygon edge with room for a new vertex.	按住 Alt 点击有空间插入顶点的多边形边。
+Invalid 	无效：
+Select	选择
+Snap 8	8 像素吸附
+Save	保存
+Undo	撤销
+Redo	重做
+Reset room	重载房间
+Placing	放置中
+Node {0}	节点 {0}
+Alt-click an edge to insert a vertex · Drag inside to move the polygon	Alt 点击边插入顶点 · 从内部拖动可移动多边形
+Add node	添加节点
+Delete node	删除节点
+Move node earlier	上移节点
+Move node later	下移节点
+Node X	节点 X 坐标
+Node Y	节点 Y 坐标
+Search objects	搜索对象
+All sources	所有来源
+Reading Loenn definitions…	正在读取 Lönn 定义…
+Reading Loenn definitions...	正在读取 Lönn 定义…
+No matching objects	没有匹配的对象
+{0}: {1}. Reset room to apply.	{0}：{1}。重载房间后生效。
+requires room initialization. Reset room to apply.	需要初始化房间。重载房间后生效。
+runtime object is absent or consumed. Reset room to apply.	运行时对象已消失或被消耗。重载房间后生效。
+requires normal room loading. Reset room to apply.	需要执行正常的房间加载。重载房间后生效。
+move the player clear to apply the edit.	请移开玩家以应用修改。
+{0}: applied after player cleared the area.	{0}：玩家离开区域后已应用修改。
+{0}: {1}. Reload room to retry.	{0}：{1}。重载房间后重试。
+{0}{1} · Manage gizmo	{0}{1} · 管理操纵器
+Bind a scene gizmo	绑定场景操纵器
+Second property	第二个属性
+Gizmo fields	操纵器字段
+Show	显示
+Hide	隐藏
+Remove binding	移除绑定
+Advanced	高级
+Degrees per unit	每单位对应角度
+Pixels per unit	每单位对应像素
+Direction: reversed	方向：反向
+Direction: normal	方向：正常
+This object has no second numeric property.	此对象没有第二个数值属性。
+Gizmo units must be finite and greater than zero.	操纵器单位比例必须是大于零的有限数值。
+Open full material library	打开完整素材库
+Keep shelf visible on editor re-entry	重进编辑器时保留素材栏
+Switch shelf to overlay	以浮层显示素材栏
+Dock shelf	停靠素材栏
+Hide quick materials	隐藏快捷素材栏
+No recent materials	没有最近使用的素材
+No favorites	没有收藏
+Unsaved chapter edits	章节有未保存的修改
+Recover edits after an unexpected exit.	恢复意外退出前的修改。
+Ignore keeps recovery points for next time.	忽略后仍可在下次使用恢复点。
+No recovery points for this chapter.	此章节没有恢复点。
+ · Source changed	 · 源文件已修改
+Recovery points	恢复点
+Restore	恢复
+Collapse	折叠
+View points	查看恢复点
+Ignore	忽略
+Confirm	确认
+Discard	丢弃
+Confirm discards these recovery points.	确认后将丢弃这些恢复点。
+The source chapter changed; recovery was not applied.	源章节已修改，无法应用恢复。
+Could not discard recovery: 	无法丢弃恢复点：
+This point belongs to an earlier version of the source chapter.	此恢复点属于较早版本的源章节。
+Recovery point saved · Ctrl+S exports	已保存恢复点 · Ctrl+S 导出
+Auto save failed: 	自动保存失败：
+Recovery point is damaged or the source chapter changed.	恢复点已损坏，或源章节已修改。
+Variables	变量
+Keep Variables open outside the editor	退出编辑器后保留变量窗口
+Session Flags	会话 Flag
+AUSP Channels unavailable	AUSP Channel 不可用
+Search names	搜索名称
+True	为真
+False	为假
+Unpin variable	取消固定变量
+Pin variable	固定变量
+No matching variables	没有匹配的变量
+Enter a name	输入名称
+Watch	监视
+Variable details	变量详情
+Drag to resize Variables	拖动调整变量窗口宽度
+RO = read-only	RO = 只读
+Watch keeps false flags visible	监视可让值为假的 Flag 保持可见
+Watching 	正在监视 
+No active session.	没有活动的游戏会话。
+Enter a variable name (1–128 characters).	请输入 1 到 128 个字符的变量名称。
+Enter a writable channel name or an existing channel.	请输入可写的 Channel 名称或现有 Channel。
+This channel is read-only.	此 Channel 为只读。
+Flag channels accept only 0 or 1.	Flag 类型的 Channel 仅接受 0 或 1。
+Counter channels require a 32-bit integer.	Counter 类型的 Channel 需要 32 位整数。
+Slider value is outside the single-precision range.	Slider 的值超出单精度浮点数范围。
+Channel update failed: 	Channel 更新失败：
+Styleground color	背景颜色
+Hidden	已隐藏
+Shared attributes	共享属性
+Conditions off	显示条件未满足
+Visible	可见
+Eligible	符合显示条件
+Group selected siblings from one parent.	请选择同一父项下的条目进行分组。
+Select adjacent siblings to preserve draw order.	请选择相邻条目，以保留绘制顺序。
+This group has shared attributes. Move children explicitly to change inheritance.	此组具有共享属性。请手动移出子项以更改继承关系。
+This placement cannot be added to either layer.	此素材无法添加到任一图层。
+This styleground cannot use that layer.	此背景无法使用目标图层。
+Invalid {0}	无效的 {0}
+Backdrop: 	背景：
+Backdrop gesture cancellation failed: 	无法取消背景调整：
+Copy	复制
+Delete	删除
+Up	上移
+Down	下移
+FG/BG	前景/背景
+Search stylegrounds…	搜索背景…
+Background stylegrounds	背景效果（BG）
+Foreground stylegrounds	背景效果（FG）
+New Apply group	新建 Apply 组
+Group selected siblings	将选中的同级条目分组
+Dissolve empty-attribute group	解散无共享属性的组
+Move out of group	移出当前组
+Solo selected group or effect	仅显示选中的组或效果
+ · Drop in center to nest	 · 拖到中部以嵌套
+Stylegrounds list	背景列表
+No stylegrounds	没有背景
+Restore session value · Alt: placement default	恢复会话初始值 · Alt：恢复素材默认值
+Inspector choices	属性可选值
+   Ctrl+Enter confirms	   Ctrl+Enter 确认
+Custom value	自定义值
+Search backgrounds	搜索背景效果
+No matching backgrounds	没有匹配的背景效果
+{0} plugin diagnostics in log	日志中有 {0} 条插件诊断信息
+Everest could not create one backdrop for {0} (created {1}).	Everest 无法为 {0} 创建单个背景（创建了 {1} 个）。
+Tile gesture cancellation could not restore the previous collision: 	取消 Tile 操作时无法恢复此前的碰撞：
+Player occupies the tile.	玩家占用了此 Tile。
+Tile update failed: 	Tile 更新失败：
+Brush	画笔
+Erase	橡皮擦
+Rect	矩形
+Fill	填充
+Pick	吸管
+Room {0}, {1}	房间坐标 {0}, {1}
+Tile ID  {0}	Tile ID  {0}
+{0} × {1} selected	已选中 {0} × {1}
+Tileset library	Tile 素材库
+Tile name or ID	Tile 名称或 ID
+{0} tiles	{0} 个 Tile
+Image must be at most 24 MB.	图片不得超过 24 MB。
+Use a PNG or JPEG up to 4096 × 4096.	请使用不超过 4096 × 4096 的 PNG 或 JPEG。
+Could not decode background image.	无法解码背景图片。
+Exit editor	退出编辑器
+Foreground	前景
+Background	背景
+Polygon	多边形
+Nodes	节点
+Radius	半径
+Angle	角度
+Rectangle	矩形
+Vector	向量
+AUSP Channels	AUSP Channel
+Apply group	Apply 组
+ · Hidden	 · 已隐藏
+  Ctrl+Enter confirms	  Ctrl+Enter 确认
+Loenn objects: 	Lönn 对象：
+Loenn definitions: 	Lönn 定义：
+The original map could not be read.	无法读取原始地图。
+No remaining map object IDs.	地图的对象 ID 已用完。
+This chapter already has an edit session.	此章节已存在编辑会话。
+Invalid recovery map.	恢复地图无效。
+Recovery map package does not match.	恢复地图的包名不匹配。
+Recovery room dimensions do not match.	恢复房间的尺寸不匹配。
+The map has no levels node.	地图缺少 levels 节点。
+Room source is unavailable.	无法读取房间源数据。
+Save map	保存地图
+Save As	另存为
+Replace existing file?	覆盖现有文件？
+Confirm the destination below.	请确认下方目标文件。
+Path and file name (.bin)	路径和文件名（.bin）
+Back	返回
+Overwrite	覆盖
+Save key (Ctrl / Ctrl+Shift)	保存按键（Ctrl / Ctrl+Shift）
+Undo / redo	撤销 / 重做
+The loaded map source could not be verified.	无法确认所加载地图的来源。
+The source map changed on disk or Everest selected a different source.	磁盘上的源地图已有变动，或 Everest 选用了其他来源。
+Original Celeste maps are protected.	Celeste 原版地图受保护。
+Everest keeps the loaded ZIP open and reuses its archive for assets.	Everest 会保持已加载的 ZIP 打开，以便继续读取其中的资源。
+The destination changed after it was selected. Check it before confirming again.	选定后目标文件已有变动，请检查文件并重新确认。
+Enter a file path ending in .bin.	请输入以 .bin 结尾的文件路径。
+The destination uses a symbolic link or junction.	目标路径使用了符号链接或目录联接。
+The written map failed validation.	写入的地图未通过验证。
+The destination file is read-only.	目标文件为只读。
+Choose a separate file. Use Save to update the source map.	请选择其他文件。写回源地图请使用“保存”。
+Map saved; recovery history could not be marked: 	地图已保存，但无法更新恢复记录：
+Recovery point saved	已保存恢复点
+Unsaved changes	未保存的修改
+LiveMapEditor: unsaved map edits	LiveMapEditor：有未保存的地图修改
+Chapter defaults applied.	已应用章节默认值。
+Chapter recovered · Save your edits	已恢复章节 · 请保存修改
+The previous file was preserved at {0}. {1}	上一个版本的文件已保留在 {0}。{1}
+Use a regular drive or network path.	请使用常规的磁盘路径或网络路径。

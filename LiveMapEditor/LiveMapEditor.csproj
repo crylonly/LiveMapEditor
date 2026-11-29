@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.9.4.2</Version>
+    <CelesteDir Condition="'$(CelesteDir)' == ''">$(CELESTE_DIR)</CelesteDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="UiAssets/icons.*;UiAssets/font-*-*.png;UiAssets/glyphs-*.tsv"
+                      LogicalName="UI/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Languages/*.tsv" LogicalName="Languages/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="LoennCore/lang/*.lang" LogicalName="Loenn/lang/%(Filename)%(Extension)" />
+    <EmbeddedResource Include="LoennCore/**/*.lua" LogicalName="Loenn/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Reference Include="KeraLua" HintPath="$(CelesteDir)/KeraLua.dll" Private="false" />
+    <Reference Include="Celeste" HintPath="$(CelesteDir)/Celeste.dll" Private="false" />
+    <Reference Include="FNA" HintPath="$(CelesteDir)/FNA.dll" Private="false" />
+    <Reference Include="MMHOOK_Celeste" HintPath="$(CelesteDir)/MMHOOK_Celeste.dll" Private="false" />
+    <Reference Include="Mono.Cecil" HintPath="$(CelesteDir)/Mono.Cecil.dll" Private="false" />
+    <Reference Include="MonoMod.RuntimeDetour" HintPath="$(CelesteDir)/MonoMod.RuntimeDetour.dll" Private="false" />
+    <Reference Include="MonoMod.Utils" HintPath="$(CelesteDir)/MonoMod.Utils.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(CelesteDir)/MMHOOK_Celeste.dll')" Text="Set CelesteDir or CELESTE_DIR to an Everest-enabled Celeste installation." />
+  </Target>
+</Project>
+
+
+
+
+
